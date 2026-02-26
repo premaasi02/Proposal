@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LazyJobSeeker Video Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4f46e5, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="py-16 px-6 max-w-6xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-indigo-600 uppercase bg-indigo-50 rounded-full">
+            LazyJobSeeker Video Proposal
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+            Video Strategy & Services: <span class="gradient-text">LazyJobSeeker</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+            Scale LazyJobSeeker by transforming your product features into high-converting visual assets that drive sign-ups.
+        </p>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-12 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-10 text-center">1. The Videos We Create</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- Ad Video -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.167H3.38a1.5 1.5 0 010-3h1.077l2.147-6.167a1.76 1.76 0 013.417.592zM15.5 10.25a2.5 2.5 0 010 3.5m2.25-6.25a5.25 5.25 0 010 9"></path></svg>
+                </div>
+                <h3 class="font-bold mb-2">Ad Videos</h3>
+                <p class="text-sm text-slate-500">Stop scroll, drive signups.</p>
+            </div>
+            <!-- Promo -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="font-bold mb-2">Promo Videos</h3>
+                <p class="text-sm text-slate-500">Hype for new features.</p>
+            </div>
+            <!-- Testimonial -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                </div>
+                <h3 class="font-bold mb-2">Testimonials</h3>
+                <p class="text-sm text-slate-500">Real stories from users.</p>
+            </div>
+            <!-- Demo -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <h3 class="font-bold mb-2">Demo Videos</h3>
+                <p class="text-sm text-slate-500">Clear feature walkthroughs.</p>
+            </div>
+            <!-- Onboarding -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h3 class="font-bold mb-2">Onboarding</h3>
+                <p class="text-sm text-slate-500">Tutorials for fast wins.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Section -->
+    <section class="py-12 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-10 text-center">2. Strategic Placement</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">Paid Ads</span>
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">Website Hero</span>
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">Organic Social</span>
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">Sales Calls & DMs</span>
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">Investor Decks</span>
+                <span class="px-5 py-2 bg-slate-100 text-slate-700 rounded-full font-medium text-sm">In-App Tutorials</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objectives Section -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">3. Our Primary Objectives</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="relative pl-8 border-l-2 border-indigo-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <h4 class="font-bold text-lg mb-2">Awareness</h4>
+                <p class="text-slate-500 text-sm">Getting the word out about your AI tools.</p>
+            </div>
+            <div class="relative pl-8 border-l-2 border-indigo-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <h4 class="font-bold text-lg mb-2">Build Trust</h4>
+                <p class="text-slate-500 text-sm">Using real results to prove the tool is legit.</p>
+            </div>
+            <div class="relative pl-8 border-l-2 border-indigo-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <h4 class="font-bold text-lg mb-2">Convert</h4>
+                <p class="text-slate-500 text-sm">Turning browsers into active users.</p>
+            </div>
+            <div class="relative pl-8 border-l-2 border-indigo-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <h4 class="font-bold text-lg mb-2">Reduce Churn</h4>
+                <p class="text-slate-500 text-sm">Ensuring users understand the full value.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 px-6 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-center">4. Pricing & Packages</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pack 1 -->
+                <div class="p-8 rounded-3xl border border-slate-700 bg-slate-800/50 flex flex-col">
+                    <h3 class="text-xl font-bold mb-2">Package 1</h3>
+                    <p class="text-indigo-400 text-sm mb-6 font-medium uppercase tracking-wider">Starter Ad Pack</p>
+                    <ul class="space-y-4 text-slate-400 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>1 x Hero Ad (60s)</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>3 x Feature Shorts (15s)</li>
+                    </ul>
+                    <p class="text-xs text-slate-500 italic mb-4">Best for Awareness & Launch</p>
+                </div>
+                <!-- Pack 2 -->
+                <div class="p-8 rounded-3xl border-2 border-indigo-500 bg-slate-800/80 shadow-2xl shadow-indigo-500/10 flex flex-col scale-105 transform">
+                    <h3 class="text-xl font-bold mb-2">Package 2</h3>
+                    <p class="text-indigo-400 text-sm mb-6 font-medium uppercase tracking-wider">Conversion Suite</p>
+                    <ul class="space-y-4 text-slate-400 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>1 x Homepage Demo (90s)</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>2 x Testimonial Edits</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>3 x Deep Dives (45s)</li>
+                    </ul>
+                    <p class="text-xs text-slate-500 italic mb-4">Best for Trust & Conversion</p>
+                </div>
+                <!-- Pack 3 -->
+                <div class="p-8 rounded-3xl border border-slate-700 bg-slate-800/50 flex flex-col">
+                    <h3 class="text-xl font-bold mb-2">Package 3</h3>
+                    <p class="text-indigo-400 text-sm mb-6 font-medium uppercase tracking-wider">Full Growth System</p>
+                    <ul class="space-y-4 text-slate-400 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>Everything in 1 & 2</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>Onboarding Library</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>8 x Social Hacks / Month</li>
+                    </ul>
+                    <p class="text-xs text-slate-500 italic mb-4">Full Funnel & Retention</p>
+                </div>
+            </div>
+
+            <div class="mt-20 p-10 bg-indigo-600 rounded-3xl text-center shadow-xl shadow-indigo-600/20">
+                <h3 class="text-2xl font-bold mb-2">Investment Plans</h3>
+                <p class="text-indigo-100 text-lg mb-8">$1,400 – $6,000</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                    <a href="https://calendly.com/premaasi8554/drive-schedule" target="_blank" class="px-8 py-4 bg-white text-indigo-600 font-bold rounded-xl hover:bg-indigo-50 transition-colors inline-block">
+                        Book Free 15-Minute Call
+                    </a>
+                    <p class="text-indigo-200 text-sm max-w-xs">Let's customize a plan that fits your exact growth needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="py-20 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8">Why Choose Us?</h2>
+        <p class="text-slate-600 leading-relaxed text-lg">
+            We focus on the <span class="text-indigo-600 font-semibold">UI</span>, the <span class="text-indigo-600 font-semibold">Product</span>, and the <span class="text-indigo-600 font-semibold">Outcome</span>. We understand that for LazyJobSeeker, the product is the hero. We make sure job seekers see exactly how you'll help them get hired.
+        </p>
+    </section>
+
+    <footer class="py-12 border-t border-slate-200 text-center text-slate-400 text-sm">
+        <p>© 2024 Video Strategy Partner. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
